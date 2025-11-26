@@ -1,0 +1,39 @@
+{
+    "scripts": {
+      "system_info.sh": {
+        "name": "系统信息检查",
+        "alias": "系统状态",
+        "icon": "fas fa-server",
+        "description": "收集并显示系统基本信息",
+        "seq": 11
+      },
+      "log_cleanup.sh": {
+        "name": "日志清理工具",
+        "alias": "日志清理",
+        "icon": "fas fa-broom",
+        "description": "清理旧的日志文件，释放磁盘空间",
+        "seq": 12
+      },
+      "service_health.sh": {
+        "name": "服务健康检查",
+        "alias": "健康检查",
+        "icon": "fas fa-heartbeat",
+        "description": "检查关键系统服务的运行状态",
+        "seq": 13
+      },
+      "long_running.sh": {
+        "name": "长时间运行任务",
+        "alias": "长时任务",
+        "icon": "fas fa-hourglass-half",
+        "description": "模拟长时间运行的任务，用于测试执行状态监控",
+        "seq": 14
+      },
+      "failing_script.sh": {
+        "name": "失败场景模拟",
+        "alias": "失败测试",
+        "icon": "fas fa-exclamation-triangle",
+        "description": "模拟各种失败场景，用于测试错误处理",
+        "seq": 15
+      }
+    }
+  }

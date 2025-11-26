@@ -1,0 +1,14 @@
+version: '3.3'
+# web-script-executor 部署
+services:
+  web-script-executor:
+    container_name: web-script-executor
+    image: web-script-executor
+    volumes:
+      # 配置
+      - "/mnt/web-script-executor/scripts:/app/script"
+      - "/mnt/web-script-executor/logs:/app/log"
+      - "/mnt/web-script-executor/config/scripts_config.json:/app/config/scripts_config.json"
+    ports:
+      - 3204:5000
+    restart: unless-stopped
