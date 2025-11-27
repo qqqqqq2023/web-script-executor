@@ -21,6 +21,10 @@ RUN apk add --no-cache \
     openrc \           
     && rm -rf /var/cache/apk/*
 
+# 更新pip和setuptools
+# arm64架构下build，需要更新工具
+# RUN pip install --upgrade pip setuptools wheel
+
 # 安装依赖
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
